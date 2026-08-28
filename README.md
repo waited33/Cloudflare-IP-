@@ -1,4 +1,5 @@
 # Cloudflare IP 优选工具（运行包）
+<img width="1220" height="1077" alt="URGDB7(BQSSEM31Z3SSJB%2" src="https://github.com/user-attachments/assets/374adbbe-0f5e-42c2-8715-f64ff5f8c4a3" />
 
 > 本目录为「开箱即用运行包」，**仅包含编译好的可执行程序，不含任何源代码**。
 > 使用者只能运行使用，**无法查看或编辑程序代码**。
