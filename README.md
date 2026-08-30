@@ -1,4 +1,4 @@
-# Cloudflare IP 优选工具
+# Cloudflare IP 优选集成 ProxyIP 工具
 
 一个带 Web UI 的 Cloudflare CDN IP 优选程序，支持**多端口扫描**、**TCPing 延迟测速**、**HTTP+TLS+Trace 三重验证**和**下载速度测速**。
 
